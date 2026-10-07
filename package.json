@@ -1,0 +1,36 @@
+{
+    "name": "clone-tabnews",
+    "version": "1.0.0",
+    "description": "Acompanhamento do curso do deschamps (o famoso curso.dev), clonando o site https://tabnews.com.br.",
+    "main": "index.js",
+    "directories": {
+        "test": "tests"
+    },
+    "scripts": {
+        "dev": "next dev",
+        "lint:check": "prettier --check .",
+        "lint:fix": "prettier --write .",
+        "test": "jest",
+        "test:watch": "jest --watchAll"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rvbonfimm/clone-tabnews.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/rvbonfimm/clone-tabnews/issues"
+    },
+    "homepage": "https://github.com/rvbonfimm/clone-tabnews#readme",
+    "devDependencies": {
+        "jest": "^30.5.2"
+    },
+    "dependencies": {
+        "dotenv": "^18.0.6",
+        "next": "^13.1.6",
+        "pg": "^8.11.3"
+    }
+}
