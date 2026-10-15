@@ -1,6 +1,6 @@
 services:
     database:
-        container_name: clone_tabnews_novo
+        container_name: clone_tabnews
         image: "postgres:16.0-alpine3.18"
         env_file:
             - ../.env.development
